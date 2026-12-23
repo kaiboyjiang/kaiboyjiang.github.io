@@ -6,6 +6,9 @@ date: 2026-08-31
 
 # What I'm reading right now
 
+12/22/2026
+- *Anna Karenina* by Leo Tolstoy
+
 11/26/2026
 - *Anna Karenina* by Leo Tolstoy
 - *Chapterhouse: Dune* by Frank Herbert
